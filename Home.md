@@ -1,6 +1,6 @@
-# .htaccess
+# `.htaccess`
 
-Geodiv utilise des urls personnalisées de SPIP, voici les règles à ajouter à votre fichier .htaccess :
+Geodiv utilise des urls personnalisées de SPIP, voici les règles à ajouter à votre fichier `.htaccess` :
 
 	# urls geodiv
 	RewriteRule ^media([0-9]+)?$	spip.php?page=article&id_article=$1 [QSA,L]
