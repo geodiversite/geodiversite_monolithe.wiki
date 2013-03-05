@@ -1,3 +1,4 @@
+
 # Fichier `.htaccess`
 
 Geodiv utilise des urls personnalisées de SPIP, voici les règles à ajouter à votre fichier `.htaccess` :
